@@ -1,0 +1,6 @@
+{
+  "name": "SIGNALMIND",
+  "description": "Intelligent Urban Traffic Signal Control & Deep Q-Network Monitoring Cockpit",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

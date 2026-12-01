@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline-variant":"#3b4b37","on-tertiary-fixed-variant":"#93000c","on-primary-fixed":"#002203","surface-bright":"#3a3939","secondary":"#69df5c","tertiary-fixed-dim":"#ffb4ab","surface-dim":"#131313","error-container":"#93000a","surface-container-high":"#2a2a2a","on-primary-fixed-variant":"#00530e","on-secondary-fixed-variant":"#005306","inverse-primary":"#006e16","on-primary":"#003907","secondary-fixed":"#85fd75","surface-container":"#201f1f","tertiary-fixed":"#ffdad6","secondary-fixed-dim":"#69df5c","on-background":"#e5e2e1","surface-variant":"#353534","inverse-surface":"#e5e2e1","surface-container-highest":"#353534","on-surface":"#e5e2e1","surface-container-low":"#1c1b1b","on-tertiary-fixed":"#410002","inverse-on-surface":"#313030","background":"#131313","tertiary":"#fff7f6","surface-tint":"#00e639","tertiary-container":"#ffd2cd","on-secondary-container":"#003202","on-secondary":"#003a03","primary-fixed":"#72ff70","primary-container":"#00ff41","error":"#ffb4ab","primary-fixed-dim":"#00e639","on-secondary-fixed":"#002201","secondary-container":"#2ca62a","primary":"#ebffe2","surface":"#131313","outline":"#84967e","on-primary-container":"#007117","on-tertiary-container":"#c40014","on-error-container":"#ffdad6","on-error":"#690005","on-tertiary":"#690006","surface-container-lowest":"#0e0e0e","on-surface-variant":"#b9ccb2"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-xl":"2.5rem","space-xs":"0.25rem","gutter-desktop":"1.5rem","margin-desktop":"2rem","space-lg":"1.5rem",gutter:"1rem","space-sm":"0.5rem","space-md":"1rem",margin:"1rem"},fontFamily:{"label-caps":["JetBrains Mono"],"body-lg":["Geist"],display:["Space Grotesk"],"body-sm":["Geist"],"headline-lg-mobile":["Space Grotesk"],"display-mobile":["Space Grotesk"],"headline-lg":["Space Grotesk"],"headline-sm":["Space Grotesk"],"telemetry-lg":["JetBrains Mono"],"body-md":["Geist"],"telemetry-md":["JetBrains Mono"],"headline-md":["Space Grotesk"],"telemetry-sm":["JetBrains Mono"]},fontSize:{"label-caps":["10px",{lineHeight:"12px",letterSpacing:"0.1em",fontWeight:"700"}],"body-lg":["16px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],display:["48px",{lineHeight:"56px",letterSpacing:"-0.03em",fontWeight:"700"}],"body-sm":["12px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"display-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"600"}],"headline-sm":["16px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"600"}],"telemetry-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"telemetry-md":["14px",{lineHeight:"20px",letterSpacing:"0.02em",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"telemetry-sm":["11px",{lineHeight:"14px",letterSpacing:"0.05em",fontWeight:"500"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between p-space-md"><div class="flex flex-col gap-space-md"><div class="p-space-sm bg-surface-container-lowest flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><div class="w-3 h-3 bg-primary-container shadow-[0_0_10px_rgba(0,255,65,0.8)]"></div><span class="font-headline-md text-headline-md tracking-wider text-primary">SIGNALMIND</span></div><p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest pl-5">INTELLIGENT TRAFFIC. SMARTER CITIES.</p></div><nav class="flex flex-col gap-space-xs pt-space-sm" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_12px_rgba(0,255,65,0.2)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all tracking-wider" data-path="live-monitoring" href="#"><span class="material-symbols-outlined text-[18px]">traffic</span><span>LIVE MONITORING</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all tracking-wider" data-path="ai-agent" href="#"><span class="material-symbols-outlined text-[18px]">psychology</span><span>AI AGENT</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all tracking-wider" data-path="traffic-control" href="#"><span class="material-symbols-outlined text-[18px]">tune</span><span>TRAFFIC CONTROL</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all tracking-wider" data-path="analytics-impact" href="#"><span class="material-symbols-outlined text-[18px]">insights</span><span>ANALYTICS &amp; IMPACT</span></a></nav></div><div class="p-space-sm bg-surface-container-lowest flex flex-col gap-space-xs"><div class="flex items-center justify-between text-on-surface-variant font-telemetry-sm text-telemetry-sm"><span class="text-primary-container">// SYS_NODE</span><span class="w-1.5 h-1.5 bg-primary-container animate-pulse"></span></div><div class="font-telemetry-sm text-telemetry-sm text-on-surface flex flex-col gap-0.5"><div class="flex justify-between"><span class="text-on-surface-variant">NODE:</span><span>4182_NW_CORE</span></div><div class="flex justify-between"><span class="text-on-surface-variant">LATENCY:</span><span class="text-secondary">12ms</span></div><div class="flex justify-between"><span class="text-on-surface-variant">ENGINE:</span><span>PYTORCH v2.4</span></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen bg-surface-container-lowest"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-low/90 backdrop-blur-md z-40 px-space-lg flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant"><span class="text-on-surface">CLUSTER // 01</span><span>/</span><span class="text-primary-container">CONTROL_PLANE</span></div><div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-1"><span class="w-2 h-2 bg-primary-container animate-ping rounded-full"></span><span class="font-label-caps text-label-caps text-primary-container tracking-wider">SYSTEM STATUS: AI ONLINE</span></div></div><div class="flex items-center gap-space-lg"><div class="font-telemetry-md text-telemetry-md text-on-surface bg-surface-container-lowest px-space-md py-1 flex items-center gap-space-sm"><span class="text-on-surface-variant font-label-caps text-label-caps">UTC</span><span>2024-10-24 14:38:09.102</span></div><button aria-label="Alerts" class="relative p-space-xs hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-on-surface-variant hover:text-on-surface text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error-container"></span></button><div class="flex items-center gap-space-sm pl-space-sm bg-surface-container-lowest py-1 pr-space-md"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-caps text-label-caps text-primary-container">OPERATOR</span><span class="font-telemetry-sm text-telemetry-sm text-on-surface">DQN_EXEC_01</span></div></div></div></header><main class="w-full pt-16 px-gutter-desktop pb-space-xl bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full gap-space-lg">
+<!-- SECTION 1: HEADER & TELEMETRY CONTROLS -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md bg-surface-container-low p-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 bg-primary-container shadow-[0_0_8px_rgba(0,255,65,0.7)]"></span>
+<h1 class="font-headline-lg text-headline-lg tracking-tight text-primary uppercase">SIGNALMIND AI VS. FIXED-TIMER BENCHMARK</h1>
+</div>
+<div class="flex items-center gap-space-sm font-label-caps text-label-caps text-on-surface-variant tracking-wider">
+<span class="text-primary-container">MODEL: DQN_V4.2</span>
+<span>//</span>
+<span class="text-on-surface">14 EVALUATED NODES</span>
+<span>//</span>
+<span>SIMULATED IMPACT TELEMETRY [VALIDATED]</span>
+</div>
+</div>
+<!-- Time Range Controls -->
+<div class="flex items-center gap-space-xs bg-surface-container-lowest p-1" id="timerange-group">
+<button class="range-btn bg-primary-container text-on-primary-container font-label-caps text-label-caps px-space-md py-1.5 font-bold transition-all shadow-[0_0_10px_rgba(0,255,65,0.25)]" data-range="24h">24H [ACTIVE]</button>
+<button class="range-btn text-on-surface-variant hover:text-primary hover:bg-surface-container-high font-label-caps text-label-caps px-space-md py-1.5 transition-all" data-range="7d">7D</button>
+<button class="range-btn text-on-surface-variant hover:text-primary hover:bg-surface-container-high font-label-caps text-label-caps px-space-md py-1.5 transition-all" data-range="30d">30D</button>
+<button class="range-btn text-on-surface-variant hover:text-primary hover:bg-surface-container-high font-label-caps text-label-caps px-space-md py-1.5 transition-all" data-range="all">ALL TIME</button>
+</div>
+</div>
+<!-- SECTION 2: TOP 4 IMPACT METRIC CARDS -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Metric 1: Wait Time -->
+<div class="bg-surface-container p-space-md flex flex-col justify-between relative group hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">// KPI_01: AVG WAIT REDUCTION</span>
+<div class="w-8 h-8 bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+</div>
+</div>
+<div class="my-space-md">
+<div class="font-display text-display text-primary-container tracking-tight leading-none drop-shadow-[0_0_12px_rgba(0,255,65,0.4)]">-38.4%</div>
+<p class="font-telemetry-sm text-telemetry-sm text-on-surface mt-space-xs">BASELINE: 68.2s → REALTIME: 42.0s</p>
+</div>
+<div class="flex items-center justify-between font-label-caps text-label-caps bg-surface-container-lowest px-space-sm py-1">
+<span class="text-on-surface-variant">DELTA</span>
+<span class="text-secondary">-26.2 SECONDS / VEH</span>
+</div>
+</div>
+<!-- Metric 2: Queue Length -->
+<div class="bg-surface-container p-space-md flex flex-col justify-between relative group hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">// KPI_02: SPATIAL QUEUE LEN</span>
+<div class="w-8 h-8 bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">sort</span>
+</div>
+</div>
+<div class="my-space-md">
+<div class="font-display text-display text-primary-container tracking-tight leading-none drop-shadow-[0_0_12px_rgba(0,255,65,0.4)]">-42.1%</div>
+<p class="font-telemetry-sm text-telemetry-sm text-on-surface mt-space-xs">CONGESTION BUFFER RECOVERY</p>
+</div>
+<div class="flex items-center justify-between font-label-caps text-label-caps bg-surface-container-lowest px-space-sm py-1">
+<span class="text-on-surface-variant">BACKLOG</span>
+<span class="text-secondary">MAX 4.8 VEH / LANE</span>
+</div>
+</div>
+<!-- Metric 3: Fuel Saved -->
+<div class="bg-surface-container p-space-md flex flex-col justify-between relative group hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">// KPI_03: IDLE FUEL SAVED</span>
+<div class="w-8 h-8 bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">local_gas_station</span>
+</div>
+</div>
+<div class="my-space-md">
+<div class="font-display text-display text-primary-container tracking-tight leading-none drop-shadow-[0_0_12px_rgba(0,255,65,0.4)]">1,420 L</div>
+<p class="font-telemetry-sm text-telemetry-sm text-on-surface mt-space-xs">PER DAY ACROSS 14 PILOT NODES</p>
+</div>
+<div class="flex items-center justify-between font-label-caps text-label-caps bg-surface-container-lowest px-space-sm py-1">
+<span class="text-on-surface-variant">EFFICIENCY</span>
+<span class="text-secondary">+101.4 L / NODE / DAY</span>
+</div>
+</div>
+<!-- Metric 4: Emissions Reduced -->
+<div class="bg-surface-container p-space-md flex flex-col justify-between relative group hover:bg-surface-container-high transition-all">
+<div class="flex items-start justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">// KPI_04: CO₂ MITIGATION</span>
+<div class="w-8 h-8 bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">eco</span>
+</div>
+</div>
+<div class="my-space-md">
+<div class="font-display text-display text-primary-container tracking-tight leading-none drop-shadow-[0_0_12px_rgba(0,255,65,0.4)]">-3.2 t</div>
+<p class="font-telemetry-sm text-telemetry-sm text-on-surface mt-space-xs">METRIC TONS MITIGATED DAILY</p>
+</div>
+<div class="flex items-center justify-between font-label-caps text-label-caps bg-surface-container-lowest px-space-sm py-1">
+<span class="text-on-surface-variant">EQUIVALENT</span>
+<span class="text-secondary">~145 CARS OFF GRID</span>
+</div>
+</div>
+</div>
+<!-- SECTION 3: COMPARATIVE PERFORMANCE VISUALIZATIONS -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Left Card: Direct Comparative Metrics (5 Cols) -->
+<div class="lg:col-span-5 bg-surface-container p-space-md flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps text-primary-container">// BENCHMARK:</span>
+<span class="font-headline-sm text-headline-sm text-on-surface uppercase">HEAD-TO-HEAD AUDIT</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">METRIC SCALE [ABS]</span>
+</div>
+<div class="flex flex-col gap-space-lg my-space-sm">
+<!-- Item 1: Average Waiting Time -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface font-semibold">AVERAGE WAITING TIME</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary-container font-bold">-26s (-38.2%)</span>
+</div>
+<!-- Fixed Timer Bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-error">
+<span>FIXED-TIMER (BASELINE)</span>
+<span>68s</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-3 relative">
+<div class="bg-error-container h-full w-[68%] transition-all duration-700"></div>
+</div>
+</div>
+<!-- SignalMind Bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-primary-container">
+<span>SIGNALMIND AI (DQN)</span>
+<span>42s</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-3 relative">
+<div class="bg-primary-container h-full w-[42%] shadow-[0_0_8px_rgba(0,255,65,0.4)] transition-all duration-700"></div>
+</div>
+</div>
+</div>
+<!-- Item 2: Peak Hour Throughput -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface font-semibold">PEAK HOUR CAPACITY</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary-container font-bold">+31.4% FLOW</span>
+</div>
+<!-- Fixed Timer Bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-error">
+<span>FIXED-TIMER</span>
+<span>1,420 veh/hr</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-3 relative">
+<div class="bg-error-container h-full w-[70%] transition-all duration-700"></div>
+</div>
+</div>
+<!-- SignalMind Bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-primary-container">
+<span>SIGNALMIND AI</span>
+<span>1,866 veh/hr</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-3 relative">
+<div class="bg-primary-container h-full w-[93%] shadow-[0_0_8px_rgba(0,255,65,0.4)] transition-all duration-700"></div>
+</div>
+</div>
+</div>
+<!-- Item 3: Stop-and-Go Cycles -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface font-semibold">STOP-AND-GO CYCLES / VEH</span>
+<span class="font-telemetry-sm text-telemetry-sm text-primary-container font-bold">-60.7% STOPS</span>
+</div>
+<!-- Fixed Timer Bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-error">
+<span>FIXED-TIMER</span>
+<span>2.8 STOPS</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-3 relative">
+<div class="bg-error-container h-full w-[93%] transition-all duration-700"></div>
+</div>
+</div>
+<!-- SignalMind Bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-primary-container">
+<span>SIGNALMIND AI</span>
+<span>1.1 STOPS</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-3 relative">
+<div class="bg-primary-container h-full w-[36%] shadow-[0_0_8px_rgba(0,255,65,0.4)] transition-all duration-700"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-lowest flex items-center justify-between font-telemetry-sm text-telemetry-sm">
+<span class="text-on-surface-variant">CALC: STATISTICAL SAMPLING (N=142,800)</span>
+<span class="text-secondary">p &lt; 0.001</span>
+</div>
+</div>
+<!-- Right Card: 24-Hour Congestion Index Curve (7 Cols) -->
+<div class="lg:col-span-7 bg-surface-container p-space-md flex flex-col justify-between">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps text-primary-container">// TEMPORAL ANALYSIS:</span>
+<span class="font-headline-sm text-headline-sm text-on-surface uppercase">24-HOUR CONGESTION INDEX (C.I.)</span>
+</div>
+<div class="flex items-center gap-space-md font-label-caps text-label-caps">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 bg-error-container inline-block"></span>
+<span class="text-error">FIXED-TIMER BASELINE</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 bg-primary-container inline-block shadow-[0_0_6px_rgba(0,255,65,0.6)]"></span>
+<span class="text-primary-container">SIGNALMIND AI</span>
+</div>
+</div>
+</div>
+<!-- Graph Viewport -->
+<div class="w-full bg-surface-container-lowest p-space-md relative flex flex-col justify-between my-space-xs min-h-[260px]">
+<!-- Tactical Grid Overlay -->
+<div class="absolute inset-0 grid grid-cols-6 grid-rows-4 pointer-events-none opacity-10">
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+<div class="border border-outline-variant"></div>
+</div>
+<!-- Dual-line Vector Chart -->
+<svg class="w-full h-44 overflow-visible relative z-10" preserveaspectratio="none" viewbox="0 0 600 160">
+<defs>
+<lineargradient id="greenGlow" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00FF41" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#00FF41" stop-opacity="0.0"></stop>
+</lineargradient>
+<lineargradient id="redGlow" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#93000A" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#93000A" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Fixed Timer Curve (Spikes at 08:00 and 18:00) -->
+<!-- 00:00(15) -> 04:00(8) -> 08:00(89) -> 12:00(52) -> 16:00(60) -> 18:00(94) -> 24:00(20) -->
+<path d="M 0 140 Q 50 148, 100 145 T 200 20 T 300 80 T 400 65 T 450 12 T 600 130 L 600 160 L 0 160 Z" fill="url(#redGlow)"></path>
+<path d="M 0 140 Q 50 148, 100 145 T 200 20 T 300 80 T 400 65 T 450 12 T 600 130" fill="none" stroke="#FF3030" stroke-dasharray="3 3" stroke-width="2"></path>
+<!-- SignalMind AI Curve (Smoothed & Suppressed) -->
+<!-- 00:00(12) -> 04:00(6) -> 08:00(38) -> 12:00(30) -> 16:00(32) -> 18:00(42) -> 24:00(15) -->
+<path d="M 0 145 Q 50 150, 100 152 T 200 95 T 300 110 T 400 105 T 450 88 T 600 140 L 600 160 L 0 160 Z" fill="url(#greenGlow)"></path>
+<path d="M 0 145 Q 50 150, 100 152 T 200 95 T 300 110 T 400 105 T 450 88 T 600 140" fill="none" stroke="#00FF41" stroke-width="2.5"></path>
+<!-- Morning Peak Indicator Dot -->
+<circle cx="200" cy="20" fill="#FF3030" r="3.5"></circle>
+<circle cx="200" cy="95" fill="#00FF41" r="3.5"></circle>
+<!-- Evening Peak Indicator Dot -->
+<circle cx="450" cy="12" fill="#FF3030" r="3.5"></circle>
+<circle cx="450" cy="88" fill="#00FF41" r="3.5"></circle>
+</svg>
+<!-- Dynamic Peak Callouts -->
+<div class="flex items-center justify-between pt-space-xs font-telemetry-sm text-telemetry-sm relative z-10">
+<div class="text-error bg-surface-container px-2 py-0.5">
+            08:00 RUSH PEAK: -57.3% SUPPRESSION
+          </div>
+<div class="text-primary-container bg-surface-container px-2 py-0.5">
+            18:00 COMMUTE: -55.3% FLAT DAMPENING
+          </div>
+</div>
+<!-- Axis Labels -->
+<div class="flex justify-between items-center text-on-surface-variant font-telemetry-sm text-telemetry-sm pt-space-sm border-t border-surface-container-high/40 mt-space-xs">
+<span>00:00</span>
+<span>04:00</span>
+<span>08:00</span>
+<span>12:00</span>
+<span>16:00</span>
+<span>20:00</span>
+<span>24:00</span>
+</div>
+</div>
+<!-- Graph Metric Footnote -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-sm font-label-caps text-label-caps">
+<span class="text-on-surface-variant">PEAK INDEX:</span>
+<span class="text-error">94.0 (CRITICAL LOCK)</span>
+<span class="text-on-surface-variant">→</span>
+<span class="text-primary-container">42.0 (FLUID TRANSIT)</span>
+</div>
+<div class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">
+          EVAL HARMONIC MEAN // SENSOR MESH v2
+        </div>
+</div>
+</div>
+</div>
+<!-- SECTION 4: URBAN SUSTAINABILITY & ECONOMIC ROI BREAKDOWN -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Card 1: Low-Density Adaptive Clearance -->
+<div class="bg-surface-container p-space-md flex flex-col justify-between group hover:bg-surface-container-high transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase">// STRATEGY 01</span>
+<div class="w-2 h-2 bg-primary-container shadow-[0_0_6px_rgba(0,255,65,0.8)]"></div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">LOW-DENSITY ADAPTIVE CLEARANCE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Zero-wait green signals on empty cross-streets eliminate unnecessary idling. Actuated micro-phases cycle in under 800ms when queue sensors verify cross-traffic emptiness.
+        </p>
+</div>
+<div class="mt-space-lg pt-space-sm bg-surface-container-lowest p-space-sm">
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1">MEASURED DOWNTIME REDUCTION</div>
+<div class="flex items-baseline justify-between">
+<span class="font-telemetry-lg text-telemetry-lg text-primary-container font-bold">-58%</span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary">IDLING TIME ELIMINATED</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Green-Wave Corridor Synchronization -->
+<div class="bg-surface-container p-space-md flex flex-col justify-between group hover:bg-surface-container-high transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase">// STRATEGY 02</span>
+<div class="w-2 h-2 bg-primary-container shadow-[0_0_6px_rgba(0,255,65,0.8)]"></div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">GREEN-WAVE CORRIDOR SYNCHRONIZATION</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Multi-node Deep Q-Network coordination establishes dynamic arterial green waves. Minimizes heavy acceleration bursts by smoothing traffic flow across adjacent intersections.
+        </p>
+</div>
+<div class="mt-space-lg pt-space-sm bg-surface-container-lowest p-space-sm">
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1">CONSERVED COMBUSTION DIRECT</div>
+<div class="flex items-baseline justify-between">
+<span class="font-telemetry-lg text-telemetry-lg text-primary-container font-bold">810 L</span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary">FUEL / DAY RECLAIMED</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Annualized Environmental ROI -->
+<div class="bg-surface-container p-space-md flex flex-col justify-between group hover:bg-surface-container-high transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase">// STRATEGY 03</span>
+<div class="w-2 h-2 bg-primary-container shadow-[0_0_6px_rgba(0,255,65,0.8)]"></div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">ANNUALIZED ENVIRONMENTAL ROI</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Projected annual savings of 1,168 tons of CO₂ across 14 intersections, equivalent to planting ~53,000 mature urban trees while drastically lowering localized particle suspension.
+        </p>
+</div>
+<div class="mt-space-lg pt-space-sm bg-surface-container-lowest p-space-sm">
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1">ECO MATRIX BALANCE</div>
+<div class="flex items-baseline justify-between">
+<span class="font-telemetry-lg text-telemetry-lg text-primary-container font-bold">1,168 t</span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary">/ YEAR NET NEGATIVE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 5: REALTIME DISPATCH CONSOLE FOOTER -->
+<div class="bg-surface-container-low p-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-primary-container uppercase">// TELEMETRY AUDIT HASH</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface font-mono">0x7F81B94AC82E9344A</span>
+</div>
+<div class="h-6 w-px bg-surface-container-high hidden sm:block"></div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">EVAL ENGINE</span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary">SIMULATION PASS 99.82% ACCURACY</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto justify-end">
+<button class="bg-surface-container-lowest hover:bg-surface-container-high text-primary-container px-space-md py-2 font-label-caps text-label-caps transition-all flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>EXPORT AUDIT CSV</span>
+</button>
+<button class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-space-md py-2 font-bold hover:shadow-[0_0_12px_rgba(0,255,65,0.4)] transition-all flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>VALIDATE IMPACT REPORT</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (function initRangeSwitcher() {
+    const buttons = document.querySelectorAll('.range-btn');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => {
+          b.className = 'range-btn text-on-surface-variant hover:text-primary hover:bg-surface-container-high font-label-caps text-label-caps px-space-md py-1.5 transition-all';
+        });
+        btn.className = 'range-btn bg-primary-container text-on-primary-container font-label-caps text-label-caps px-space-md py-1.5 font-bold transition-all shadow-[0_0_10px_rgba(0,255,65,0.25)]';
+      });
+    });
+  })();
+</script></main></div></body></html>

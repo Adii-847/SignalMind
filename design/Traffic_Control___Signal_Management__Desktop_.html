@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline-variant":"#3b4b37","on-tertiary-fixed-variant":"#93000c","on-primary-fixed":"#002203","surface-bright":"#3a3939","secondary":"#69df5c","tertiary-fixed-dim":"#ffb4ab","surface-dim":"#131313","error-container":"#93000a","surface-container-high":"#2a2a2a","on-primary-fixed-variant":"#00530e","on-secondary-fixed-variant":"#005306","inverse-primary":"#006e16","on-primary":"#003907","secondary-fixed":"#85fd75","surface-container":"#201f1f","tertiary-fixed":"#ffdad6","secondary-fixed-dim":"#69df5c","on-background":"#e5e2e1","surface-variant":"#353534","inverse-surface":"#e5e2e1","surface-container-highest":"#353534","on-surface":"#e5e2e1","surface-container-low":"#1c1b1b","on-tertiary-fixed":"#410002","inverse-on-surface":"#313030","background":"#131313","tertiary":"#fff7f6","surface-tint":"#00e639","tertiary-container":"#ffd2cd","on-secondary-container":"#003202","on-secondary":"#003a03","primary-fixed":"#72ff70","primary-container":"#00ff41","error":"#ffb4ab","primary-fixed-dim":"#00e639","on-secondary-fixed":"#002201","secondary-container":"#2ca62a","primary":"#ebffe2","surface":"#131313","outline":"#84967e","on-primary-container":"#007117","on-tertiary-container":"#c40014","on-error-container":"#ffdad6","on-error":"#690005","on-tertiary":"#690006","surface-container-lowest":"#0e0e0e","on-surface-variant":"#b9ccb2"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-xl":"2.5rem","space-xs":"0.25rem","gutter-desktop":"1.5rem","margin-desktop":"2rem","space-lg":"1.5rem",gutter:"1rem","space-sm":"0.5rem","space-md":"1rem",margin:"1rem"},fontFamily:{"label-caps":["JetBrains Mono"],"body-lg":["Geist"],display:["Space Grotesk"],"body-sm":["Geist"],"headline-lg-mobile":["Space Grotesk"],"display-mobile":["Space Grotesk"],"headline-lg":["Space Grotesk"],"headline-sm":["Space Grotesk"],"telemetry-lg":["JetBrains Mono"],"body-md":["Geist"],"telemetry-md":["JetBrains Mono"],"headline-md":["Space Grotesk"],"telemetry-sm":["JetBrains Mono"]},fontSize:{"label-caps":["10px",{lineHeight:"12px",letterSpacing:"0.1em",fontWeight:"700"}],"body-lg":["16px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],display:["48px",{lineHeight:"56px",letterSpacing:"-0.03em",fontWeight:"700"}],"body-sm":["12px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"display-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"600"}],"headline-sm":["16px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"600"}],"telemetry-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"telemetry-md":["14px",{lineHeight:"20px",letterSpacing:"0.02em",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"telemetry-sm":["11px",{lineHeight:"14px",letterSpacing:"0.05em",fontWeight:"500"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between p-space-md"><div class="flex flex-col gap-space-md"><div class="p-space-sm bg-surface-container-lowest flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><div class="w-3 h-3 bg-primary-container shadow-[0_0_10px_rgba(0,255,65,0.8)]"></div><span class="font-headline-md text-headline-md tracking-wider text-primary">SIGNALMIND</span></div><p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest pl-5">INTELLIGENT TRAFFIC. SMARTER CITIES.</p></div><nav class="flex flex-col gap-space-xs pt-space-sm" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_12px_rgba(0,255,65,0.2)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all tracking-wider" data-path="live-monitoring" href="#"><span class="material-symbols-outlined text-[18px]">traffic</span><span>LIVE MONITORING</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all tracking-wider" data-path="ai-agent" href="#"><span class="material-symbols-outlined text-[18px]">psychology</span><span>AI AGENT</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-all tracking-wider bg-primary-container text-on-primary-container font-semibold shadow-[0_0_12px_rgba(0,255,65,0.2)]" data-path="traffic-control" href="#"><span class="material-symbols-outlined text-[18px]">tune</span><span>TRAFFIC CONTROL</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-label-caps text-label-caps text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all tracking-wider" data-path="analytics-impact" href="#"><span class="material-symbols-outlined text-[18px]">insights</span><span>ANALYTICS &amp; IMPACT</span></a></nav></div><div class="p-space-sm bg-surface-container-lowest flex flex-col gap-space-xs"><div class="flex items-center justify-between text-on-surface-variant font-telemetry-sm text-telemetry-sm"><span class="text-primary-container">// SYS_NODE</span><span class="w-1.5 h-1.5 bg-primary-container animate-pulse"></span></div><div class="font-telemetry-sm text-telemetry-sm text-on-surface flex flex-col gap-0.5"><div class="flex justify-between"><span class="text-on-surface-variant">NODE:</span><span>4182_NW_CORE</span></div><div class="flex justify-between"><span class="text-on-surface-variant">LATENCY:</span><span class="text-secondary">12ms</span></div><div class="flex justify-between"><span class="text-on-surface-variant">ENGINE:</span><span>PYTORCH v2.4</span></div></div></div></aside><div class="pl-72 flex flex-col min-h-screen bg-surface-container-lowest"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-low/90 backdrop-blur-md z-40 px-space-lg flex items-center justify-between shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant"><span class="text-on-surface">CLUSTER // 01</span><span>/</span><span class="text-primary-container">CONTROL_PLANE</span></div><div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-1"><span class="w-2 h-2 bg-primary-container animate-ping rounded-full"></span><span class="font-label-caps text-label-caps text-primary-container tracking-wider">SYSTEM STATUS: AI ONLINE</span></div></div><div class="flex items-center gap-space-lg"><div class="font-telemetry-md text-telemetry-md text-on-surface bg-surface-container-lowest px-space-md py-1 flex items-center gap-space-sm"><span class="text-on-surface-variant font-label-caps text-label-caps">UTC</span><span>2024-10-24 14:38:09.102</span></div><button aria-label="Alerts" class="relative p-space-xs hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-on-surface-variant hover:text-on-surface text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error-container"></span></button><div class="flex items-center gap-space-sm pl-space-sm bg-surface-container-lowest py-1 pr-space-md"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-caps text-label-caps text-primary-container">OPERATOR</span><span class="font-telemetry-sm text-telemetry-sm text-on-surface">DQN_EXEC_01</span></div></div></div></header><main class="w-full pt-16 px-gutter-desktop pb-space-xl bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full gap-space-lg">
+<!-- TOP TELEMETRY RIBBON -->
+<section class="bg-surface-container-low p-space-md shadow-md flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-lg">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 bg-primary-container"></span>
+          JUNCTION_LOCATOR // SYSTEM 01
+        </span>
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">INTERSECTION NODE: 4182_NW_CORE</h1>
+</div>
+<div class="hidden sm:block h-8 w-px bg-surface-container-high"></div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CURRENT PHASING ARCHITECTURE</span>
+<div class="flex items-center gap-2">
+<span class="font-telemetry-md text-telemetry-md text-primary-container bg-surface-container-lowest px-2 py-0.5">PHASE 02</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">EAST-WEST CORRIDOR FLOW</span>
+</div>
+</div>
+</div>
+<!-- METRICS + COUNTDOWN BLOCK -->
+<div class="flex flex-wrap items-center gap-space-md w-full xl:w-auto justify-between xl:justify-end">
+<div class="flex items-center gap-space-md bg-surface-container-lowest px-space-md py-space-sm">
+<div class="flex flex-col text-right">
+<span class="font-label-caps text-label-caps text-on-surface-variant">QUEUED VEHICLES</span>
+<span class="font-telemetry-lg text-telemetry-lg text-primary">38 <span class="font-label-caps text-label-caps text-on-surface-variant">VEH</span></span>
+</div>
+<div class="h-6 w-px bg-surface-container-high"></div>
+<div class="flex flex-col text-right">
+<span class="font-label-caps text-label-caps text-on-surface-variant">AVG DENSITY</span>
+<span class="font-telemetry-lg text-telemetry-lg text-secondary">64%</span>
+</div>
+<div class="h-6 w-px bg-surface-container-high"></div>
+<div class="flex flex-col text-right">
+<span class="font-label-caps text-label-caps text-on-surface-variant">SUPERVISION</span>
+<span class="font-telemetry-md text-telemetry-md text-primary-container">AI ADAPTIVE</span>
+</div>
+</div>
+<!-- DIGITAL TIMER BOX -->
+<div class="bg-surface-container-lowest px-space-lg py-2 flex items-center gap-space-sm shadow-[0_0_15px_rgba(0,255,65,0.1)]">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">EXPIRATION</span>
+<span class="font-label-caps text-label-caps text-primary-container">COUNTDOWN</span>
+</div>
+<span class="font-telemetry-lg text-display text-primary-container tracking-wider tabular-nums leading-none" id="phaseTimer">00:21</span>
+</div>
+</div>
+</section>
+<!-- MAIN OPERATIONAL COCKPIT: 2 COLUMN WORKSTATION -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT PANE: 4-WAY INTERSECTION STATE & TOPOLOGICAL SCHEMATIC -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- SCHEMATIC CONTAINER -->
+<div class="bg-surface-container-low p-space-md shadow-lg relative flex flex-col gap-space-md overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant">
+<span class="w-2 h-2 bg-primary-container"></span>
+<span>TOPOLOGY MATRIX // REAL-TIME GEOMETRY</span>
+</div>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary bg-surface-container-lowest px-2 py-0.5">CYCLE 189_B</span>
+</div>
+<!-- NORTH APPROACH CARD -->
+<div class="w-full bg-surface-container-lowest p-space-sm flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-3 h-10 bg-error flex items-center justify-center shadow-[0_0_10px_rgba(255,48,48,0.4)]">
+<span class="w-1.5 h-1.5 bg-on-error rounded-full animate-ping"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-primary tracking-wider">NORTHBOUND</span>
+<span class="font-label-caps text-label-caps bg-error-container text-error px-1.5 py-0.2">RED // LOCKED</span>
+</div>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">APPROACH ID: ARM_01_N</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg text-right">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">QUEUE</p>
+<p class="font-telemetry-md text-telemetry-md text-error">14 VEH</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">DENSITY</p>
+<p class="font-telemetry-md text-telemetry-md text-on-surface">72%</p>
+</div>
+<div class="bg-surface-container-high px-2 py-1">
+<p class="font-label-caps text-label-caps text-on-surface-variant">WAIT TIME</p>
+<p class="font-telemetry-sm text-telemetry-sm text-error">52 SEC</p>
+</div>
+</div>
+</div>
+<!-- MIDDLE ROW: WEST CARD + INTERSECTION VECTOR CANVAS + EAST CARD -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-sm items-stretch">
+<!-- WEST APPROACH CARD -->
+<div class="md:col-span-3 bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">WEST</span>
+<span class="w-2.5 h-2.5 bg-primary-container shadow-[0_0_8px_rgba(0,255,65,0.8)]"></span>
+</div>
+<span class="font-label-caps text-label-caps text-primary-container bg-surface-container px-1 py-0.5 block w-max">OPEN_PASS</span>
+</div>
+<div class="flex flex-col gap-1.5 my-3">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm">
+<span class="text-on-surface-variant">QUEUE</span>
+<span class="text-primary-container font-semibold">06 VEH</span>
+</div>
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm">
+<span class="text-on-surface-variant">DENSITY</span>
+<span class="text-on-surface">41%</span>
+</div>
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm">
+<span class="text-on-surface-variant">FLOW</span>
+<span class="text-secondary font-semibold">45 km/h</span>
+</div>
+</div>
+<div class="w-full bg-surface-container h-1">
+<div class="bg-primary-container h-full w-[41%]"></div>
+</div>
+</div>
+<!-- SCHEMATIC VECTOR VISUAL -->
+<div class="md:col-span-6 bg-surface-container-lowest h-64 relative flex items-center justify-center overflow-hidden">
+<!-- Road Mesh Grid Background -->
+<svg class="absolute inset-0 w-full h-full" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="16" id="roadGrid" patternunits="userSpaceOnUse" width="16">
+<path d="M 16 0 L 0 0 0 16" fill="none" stroke="#1c1b1b" stroke-width="1"></path>
+</pattern>
+<lineargradient id="flowGreen" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#00ff41" stop-opacity="0.1"></stop>
+<stop offset="50%" stop-color="#00ff41" stop-opacity="0.9"></stop>
+<stop offset="100%" stop-color="#00ff41" stop-opacity="0.1"></stop>
+</lineargradient>
+</defs>
+<rect fill="url(#roadGrid)" height="100%" width="100%"></rect>
+<!-- Road Corridors -->
+<rect fill="#131313" height="100%" width="28%" x="36%" y="0"></rect>
+<rect fill="#131313" height="28%" width="100%" x="0" y="36%"></rect>
+<!-- Road Centerlines -->
+<line stroke="#353534" stroke-dasharray="4 4" stroke-width="1" x1="50%" x2="50%" y1="0" y2="36%"></line>
+<line stroke="#353534" stroke-dasharray="4 4" stroke-width="1" x1="50%" x2="50%" y1="64%" y2="100%"></line>
+<line stroke="#353534" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="36%" y1="50%" y2="50%"></line>
+<line stroke="#353534" stroke-dasharray="4 4" stroke-width="1" x1="64%" x2="100%" y1="50%" y2="50%"></line>
+<!-- North Stop Line (Solid Red) -->
+<line stroke="#ffb4ab" stroke-width="3" x1="36%" x2="64%" y1="36%" y2="36%"></line>
+<circle class="animate-pulse" cx="50%" cy="32%" fill="#ffb4ab" r="4"></circle>
+<!-- South Stop Line (Solid Red) -->
+<line stroke="#ffb4ab" stroke-width="3" x1="36%" x2="64%" y1="64%" y2="64%"></line>
+<circle class="animate-pulse" cx="50%" cy="68%" fill="#ffb4ab" r="4"></circle>
+<!-- East-West Green Flow Vectors -->
+<rect fill="url(#flowGreen)" height="16%" width="100%" x="0" y="42%"></rect>
+<path d="M 10 50 L 90 50 M 110 50 L 190 50 M 210 50 L 290 50" stroke="#00ff41" stroke-dasharray="12 8" stroke-linecap="square" stroke-width="2"></path>
+<!-- Directional dynamic chevrons -->
+<polygon fill="#00ff41" points="120,47 126,50 120,53"></polygon>
+<polygon fill="#00ff41" points="180,47 186,50 180,53"></polygon>
+<polygon fill="#00ff41" points="240,47 246,50 240,53"></polygon>
+<!-- Central Node HUD Marker -->
+<rect fill="#0e0e0e" height="12%" stroke="#00ff41" stroke-width="1" width="12%" x="44%" y="44%"></rect>
+<text dominant-baseline="middle" fill="#00ff41" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="50%" y="52%">N4182</text>
+</svg>
+<!-- Telemetry Overlay Floating Badges -->
+<div class="absolute top-2 left-2 bg-surface-container-high px-1.5 py-0.5 font-label-caps text-label-caps text-on-surface-variant">
+              SURFACE_IR: NOMINAL
+            </div>
+<div class="absolute bottom-2 right-2 bg-surface-container-high px-1.5 py-0.5 font-label-caps text-label-caps text-primary-container">
+              FLOW_RATE: 1,480 PCU/H
+            </div>
+</div>
+<!-- EAST APPROACH CARD -->
+<div class="md:col-span-3 bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">EAST</span>
+<span class="w-2.5 h-2.5 bg-primary-container shadow-[0_0_8px_rgba(0,255,65,0.8)]"></span>
+</div>
+<span class="font-label-caps text-label-caps text-primary-container bg-surface-container px-1 py-0.5 block w-max">OPEN_PASS</span>
+</div>
+<div class="flex flex-col gap-1.5 my-3">
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm">
+<span class="text-on-surface-variant">QUEUE</span>
+<span class="text-primary-container font-semibold">05 VEH</span>
+</div>
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm">
+<span class="text-on-surface-variant">DENSITY</span>
+<span class="text-on-surface">38%</span>
+</div>
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm">
+<span class="text-on-surface-variant">FLOW</span>
+<span class="text-secondary font-semibold">42 km/h</span>
+</div>
+</div>
+<div class="w-full bg-surface-container h-1">
+<div class="bg-primary-container h-full w-[38%]"></div>
+</div>
+</div>
+</div>
+<!-- SOUTH APPROACH CARD -->
+<div class="w-full bg-surface-container-lowest p-space-sm flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-3 h-10 bg-error flex items-center justify-center shadow-[0_0_10px_rgba(255,48,48,0.4)]">
+<span class="w-1.5 h-1.5 bg-on-error rounded-full animate-ping"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-primary tracking-wider">SOUTHBOUND</span>
+<span class="font-label-caps text-label-caps bg-error-container text-error px-1.5 py-0.2">RED // LOCKED</span>
+</div>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">APPROACH ID: ARM_03_S</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg text-right">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">QUEUE</p>
+<p class="font-telemetry-md text-telemetry-md text-error">13 VEH</p>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">DENSITY</p>
+<p class="font-telemetry-md text-telemetry-md text-on-surface">68%</p>
+</div>
+<div class="bg-surface-container-high px-2 py-1">
+<p class="font-label-caps text-label-caps text-on-surface-variant">WAIT TIME</p>
+<p class="font-telemetry-sm text-telemetry-sm text-error">48 SEC</p>
+</div>
+</div>
+</div>
+<!-- HARDWARE ACTUATOR TICKER STRIP -->
+<div class="bg-surface-container-lowest p-space-sm flex flex-wrap items-center justify-between gap-space-sm text-on-surface-variant font-telemetry-sm text-telemetry-sm">
+<div class="flex items-center gap-2">
+<span class="text-on-surface-variant">ACTUATOR LATENCY:</span>
+<span class="text-secondary font-semibold">12ms</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface-variant">SIGNAL SYNC:</span>
+<span class="text-primary-container font-semibold">PHASE_LOCK</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface-variant">RELAY FAILSAFE:</span>
+<span class="text-primary-container font-semibold">PASS (0 ERRORS)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface-variant">FIRMWARE:</span>
+<span class="text-on-surface">VMC_v4.1.9_RELEASE</span>
+</div>
+</div>
+</div>
+<!-- CAMERA FEEDS PREVIEWS (SURVEILLANCE GROUND-TRUTH) -->
+<div class="grid grid-cols-2 gap-space-md">
+<div class="bg-surface-container-low p-space-sm flex flex-col gap-2 relative shadow-md">
+<div class="flex items-center justify-between font-label-caps text-label-caps text-on-surface-variant">
+<span>CAM_01 // N_APPROACH (OPTICAL)</span>
+<span class="text-error flex items-center gap-1"><span class="w-1.5 h-1.5 bg-error animate-pulse"></span>LIVE</span>
+</div>
+<div class="relative w-full h-32 bg-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover opacity-80" data-alt="Black and white high-contrast surveillance camera feed of a multi-lane urban intersection from above, showing queued vehicles in stark terminal matrix visual style, deep dark shadows and neon green tracking bounding boxes on car silhouettes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvfuoGhsb4y8bRc2wNtoiX1Klz-mD9xpaSBWbnvL3kZ3rb3W8F6H-xRQP5HQY_Y4h8ds2w0p4SlTgXio80FxFBWlIl43HrHEw87ckgV5APpiwFfBcP9yHliGD1QR0gTa9UPWwCcmP8pGFjwQFxjA4O_nrs-l_b0--q4eQYUn2XiYQPwkQddye2jiLPo14EdG2Xot-KOF2cLiPx2Juf10o2wRXZME0fOXSNH5EwemjK"/>
+<div class="absolute bottom-1 left-2 font-telemetry-sm text-telemetry-sm text-primary-container bg-surface-container-lowest/80 px-1">
+              DETECTIONS: 14 OBJECTS [99.2%]
+            </div>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-sm flex flex-col gap-2 relative shadow-md">
+<div class="flex items-center justify-between font-label-caps text-label-caps text-on-surface-variant">
+<span>CAM_02 // E_APPROACH (OPTICAL)</span>
+<span class="text-primary-container flex items-center gap-1"><span class="w-1.5 h-1.5 bg-primary-container"></span>LIVE</span>
+</div>
+<div class="relative w-full h-32 bg-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover opacity-80" data-alt="Monochrome surveillance thermal camera perspective of open city crossway with moving cars moving left to right at night, smooth velocity heat signatures, dark noir contrast with minimal green vector analytics line overlays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4xu5jeGsarW8hpawbLp2C0z9sOJRZCvnvn8etPVUlgyYI2oYg89yjMFCrsXX--dWgv093QZ128p_n0fc9KuO-BkWYtw7UqGAPYf7uy-zRgyrkpXiuYImAA13_tbLNBlJbqDOdaedTcg07tuAnyFji3AW9y0apEVlX3OVmerFl6BRBaGxZrYpzNFzzH4lJ-L2qDivXKWPpX0bLpUyLTGguqHI3GSgXN6M2thax2eQs"/>
+<div class="absolute bottom-1 left-2 font-telemetry-sm text-telemetry-sm text-primary-container bg-surface-container-lowest/80 px-1">
+              DETECTIONS: 05 OBJECTS [98.7%]
+            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT PANE: CONTROL MODE CONFIGURATION & MANUAL OVERRIDES -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- MODE SELECTION PANEL -->
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-primary-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+            CONTROLLER GOVERNANCE MODE
+          </span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">AUTH: LEVEL_4_DIRECTOR</span>
+</div>
+<!-- Mode Radio Cards -->
+<div class="flex flex-col gap-space-sm" id="modeSelectorContainer">
+<!-- AI Adaptive Mode Card (Active Default) -->
+<div class="mode-card bg-surface-container-lowest p-space-md cursor-pointer transition-all shadow-[0_0_12px_rgba(0,255,65,0.15)] flex flex-col gap-space-xs" data-mode="ai">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-3.5 h-3.5 bg-primary-container flex items-center justify-center">
+<span class="w-1.5 h-1.5 bg-on-primary-container"></span>
+</span>
+<span class="font-headline-sm text-headline-sm text-primary">AI ADAPTIVE MODE</span>
+</div>
+<span class="font-label-caps text-label-caps bg-primary-container text-on-primary-container px-2 py-0.5 font-bold">ACTIVE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-6">
+              DQN agent continuously adjusts phase duration dynamically from real-time approach density and predictive queuing algorithms.
+            </p>
+<div class="pl-6 pt-1 flex items-center gap-space-md font-telemetry-sm text-telemetry-sm text-secondary">
+<span>LOSS_DELTA: -0.042</span>
+<span>•</span>
+<span>REWARD_AVG: +8.41</span>
+</div>
+</div>
+<!-- Fixed Timer Mode Card -->
+<div class="mode-card bg-surface-container-lowest p-space-md cursor-pointer hover:bg-surface-container transition-all flex flex-col gap-space-xs" data-mode="fixed">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-3.5 h-3.5 bg-surface-container-high flex items-center justify-center"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface">FIXED TIMER MODE</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">STANDBY</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-6">
+              Traditional statutory cycles. Rigid 60-second fixed phase transitions regardless of fluctuations in queue densities.
+            </p>
+</div>
+<!-- Manual Demonstration Mode Card -->
+<div class="mode-card bg-surface-container-lowest p-space-md cursor-pointer hover:bg-surface-container transition-all flex flex-col gap-space-xs" data-mode="manual">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-3.5 h-3.5 bg-surface-container-high flex items-center justify-center"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface">MANUAL OVERRIDE MODE</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">OPERATOR HELD</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-6">
+              Direct telemetry keys. Grants field engineer command lines over individual physical relay switches and corridor phases.
+            </p>
+</div>
+</div>
+</div>
+<!-- FINE-TUNING SLIDERS & ACTUATION TOGGLES -->
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 bg-secondary"></span>
+            POLICY PARAMETER FINE-TUNING
+          </span>
+<span class="font-telemetry-sm text-telemetry-sm text-secondary">REAL-TIME PROPAGATION</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Slider 1: Min Green -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-on-surface" for="minGreenSlider">MINIMUM GREEN INTERVAL</label>
+<span class="font-telemetry-md text-telemetry-md text-primary-container bg-surface-container-lowest px-2 py-0.5" id="minGreenVal">24 SEC</span>
+</div>
+<input class="w-full accent-primary-container bg-surface-container-lowest h-1.5 cursor-pointer" id="minGreenSlider" max="60" min="10" type="range" value="24"/>
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-on-surface-variant">
+<span>10s (Rapid)</span>
+<span>Baseline: 24s</span>
+<span>60s (Sustained)</span>
+</div>
+</div>
+<!-- Slider 2: Max Green Extension -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-on-surface" for="maxGreenSlider">MAXIMUM GREEN EXTENSION</label>
+<span class="font-telemetry-md text-telemetry-md text-primary-container bg-surface-container-lowest px-2 py-0.5" id="maxGreenVal">45 SEC</span>
+</div>
+<input class="w-full accent-primary-container bg-surface-container-lowest h-1.5 cursor-pointer" id="maxGreenSlider" max="90" min="20" type="range" value="45"/>
+<div class="flex justify-between font-telemetry-sm text-telemetry-sm text-on-surface-variant">
+<span>20s</span>
+<span>Cap: 45s</span>
+<span>90s (Peak Hour)</span>
+</div>
+</div>
+<div class="h-px bg-surface-container-high my-1"></div>
+<!-- Toggles Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<!-- Pedestrian Priority Toggle -->
+<div class="bg-surface-container-lowest p-space-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface">PEDESTRIAN PRIORITY</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">CROSSWALK DEMAND</span>
+</div>
+<button class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-2 py-1 uppercase font-bold tracking-wider hover:opacity-90 transition-opacity" id="pedToggle">
+                ENABLED
+              </button>
+</div>
+<!-- Emergency Vehicle Preemption -->
+<div class="bg-surface-container-lowest p-space-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface">EMERGENCY PREEMPTION</span>
+<span class="font-telemetry-sm text-telemetry-sm text-on-surface-variant">SIREN/V2X BEACON</span>
+</div>
+<div class="bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps px-2 py-1 uppercase">
+                STANDBY
+              </div>
+</div>
+</div>
+</div>
+</div>
+<!-- CRITICAL EMERGENCY OVERRIDE ACTIONS -->
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-sm shadow-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-error flex items-center gap-1.5 font-bold">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+            DISPATCH INTERVENTION TRIGGER
+          </span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">OVERRIDE LOCKOUT: READY</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mt-1">
+<!-- Force Red Halt -->
+<button class="w-full bg-error-container hover:bg-error hover:text-on-error text-error p-space-sm flex items-center justify-center gap-2 font-label-caps text-label-caps uppercase font-bold transition-all shadow-[0_0_12px_rgba(147,0,10,0.3)]" id="btnAllRed">
+<span class="material-symbols-outlined text-[16px]">pan_tool</span>
+            EMERGENCY ALL-RED
+          </button>
+<!-- Resume AI Operation -->
+<button class="w-full bg-primary-container hover:bg-primary-fixed-dim text-on-primary-container p-space-sm flex items-center justify-center gap-2 font-label-caps text-label-caps uppercase font-bold transition-all shadow-[0_0_12px_rgba(0,255,65,0.25)]" id="btnResumeAI">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+            RESUME AI CONTROL
+          </button>
+<!-- Force N/S Corridor -->
+<button class="w-full bg-surface-container-lowest hover:bg-surface-container text-on-surface p-space-sm flex items-center justify-between font-label-caps text-label-caps uppercase transition-colors" id="btnForceNS">
+<span>FORCE N-S GREEN</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">north</span>
+</button>
+<!-- Force E/W Corridor -->
+<button class="w-full bg-surface-container-lowest hover:bg-surface-container text-on-surface p-space-sm flex items-center justify-between font-label-caps text-label-caps uppercase transition-colors" id="btnForceEW">
+<span>FORCE E-W GREEN</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">east</span>
+</button>
+</div>
+</div>
+<!-- STATUS LOG CONSOLE FEED -->
+<div class="bg-surface-container-lowest p-space-sm flex flex-col gap-2 font-telemetry-sm text-telemetry-sm">
+<div class="flex items-center justify-between text-on-surface-variant border-b border-surface-container pb-1">
+<span class="font-label-caps text-label-caps text-primary-container">// DISPATCH KERNEL LOG STREAM</span>
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-primary-container animate-pulse"></span>
+            LIVE BUFFER
+          </span>
+</div>
+<div class="flex flex-col gap-1 max-h-28 overflow-y-auto text-on-surface leading-tight font-telemetry-sm" id="kernelLogs">
+<div class="text-on-surface-variant">14:38:02.11 &gt; ACTUATOR_INIT: Sync pulse locked to Node 4182.</div>
+<div class="text-primary-container font-semibold">14:38:05.48 &gt; AI_ADAPTIVE_ACTIVE: Optimizing E-W Corridor. Next scheduled evaluation in 4.2s.</div>
+<div class="text-on-surface">14:38:07.90 &gt; DETECT_STREAM: Approach North density surge (+4 veh). Threshold stable.</div>
+<div class="text-secondary">14:38:09.10 &gt; QUEUE_ESTIMATE: E-W throughput clearance rate nominal at 44 km/h.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // Phase Timer logic
+    let remainingSeconds = 21;
+    const timerElem = document.getElementById('phaseTimer');
+    const logBox = document.getElementById('kernelLogs');
+
+    function appendLog(text, colorClass = 'text-on-surface') {
+      if (!logBox) return;
+      const now = new Date();
+      const timeStr = now.toISOString().substring(11, 22);
+      const row = document.createElement('div');
+      row.className = `${colorClass} transition-opacity duration-300`;
+      row.textContent = `${timeStr} > ${text}`;
+      logBox.appendChild(row);
+      logBox.scrollTop = logBox.scrollHeight;
+    }
+
+    setInterval(() => {
+      if (remainingSeconds > 0) {
+        remainingSeconds--;
+      } else {
+        remainingSeconds = 45; // loop back for dynamic simulation
+        appendLog('PHASE_SHIFT: Transitioning active green corridor dynamically.', 'text-primary-container font-semibold');
+      }
+      if (timerElem) {
+        timerElem.textContent = '00:' + (remainingSeconds < 10 ? '0' + remainingSeconds : remainingSeconds);
+      }
+    }, 1000);
+
+    // Mode Selector interaction
+    const modeCards = document.querySelectorAll('.mode-card');
+    modeCards.forEach(card => {
+      card.addEventListener('click', () => {
+        modeCards.forEach(c => {
+          c.classList.remove('shadow-[0_0_12px_rgba(0,255,65,0.15)]');
+          const statusTag = c.querySelector('.font-label-caps');
+          if (statusTag && statusTag.textContent === 'ACTIVE') {
+            statusTag.textContent = 'STANDBY';
+            statusTag.className = 'font-label-caps text-label-caps text-on-surface-variant';
+          }
+          const led = c.querySelector('.w-3\\.5');
+          if (led) {
+            led.className = 'w-3.5 h-3.5 bg-surface-container-high flex items-center justify-center';
+            led.innerHTML = '';
+          }
+        });
+
+        card.classList.add('shadow-[0_0_12px_rgba(0,255,65,0.15)]');
+        const currentTag = card.querySelector('.font-label-caps');
+        if (currentTag) {
+          currentTag.textContent = 'ACTIVE';
+          currentTag.className = 'font-label-caps text-label-caps bg-primary-container text-on-primary-container px-2 py-0.5 font-bold';
+        }
+        const activeLed = card.querySelector('.w-3\\.5');
+        if (activeLed) {
+          activeLed.className = 'w-3.5 h-3.5 bg-primary-container flex items-center justify-center';
+          activeLed.innerHTML = '<span class="w-1.5 h-1.5 bg-on-primary-container"></span>';
+        }
+
+        const modeType = card.getAttribute('data-mode');
+        appendLog(`MODE_ENGAGED: Controller state switched to [${modeType.toUpperCase()}_MODE]`, 'text-secondary font-semibold');
+      });
+    });
+
+    // Slider Listeners
+    const minSlider = document.getElementById('minGreenSlider');
+    const minVal = document.getElementById('minGreenVal');
+    if (minSlider && minVal) {
+      minSlider.addEventListener('input', (e) => {
+        minVal.textContent = e.target.value + ' SEC';
+      });
+      minSlider.addEventListener('change', (e) => {
+        appendLog(`PARAM_UPDATE: MIN_GREEN_INTERVAL locked to ${e.target.value}s`, 'text-on-surface-variant');
+      });
+    }
+
+    const maxSlider = document.getElementById('maxGreenSlider');
+    const maxVal = document.getElementById('maxGreenVal');
+    if (maxSlider && maxVal) {
+      maxSlider.addEventListener('input', (e) => {
+        maxVal.textContent = e.target.value + ' SEC';
+      });
+      maxSlider.addEventListener('change', (e) => {
+        appendLog(`PARAM_UPDATE: MAX_GREEN_EXTENSION calibrated to ${e.target.value}s`, 'text-on-surface-variant');
+      });
+    }
+
+    // Pedestrian Toggle
+    const pedToggle = document.getElementById('pedToggle');
+    if (pedToggle) {
+      pedToggle.addEventListener('click', () => {
+        const isEnabled = pedToggle.textContent.trim() === 'ENABLED';
+        if (isEnabled) {
+          pedToggle.textContent = 'DISABLED';
+          pedToggle.className = 'bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps px-2 py-1 uppercase';
+          appendLog('POLICY_SUSPEND: Crosswalk call evaluation deactivated.', 'text-error');
+        } else {
+          pedToggle.textContent = 'ENABLED';
+          pedToggle.className = 'bg-primary-container text-on-primary-container font-label-caps text-label-caps px-2 py-1 uppercase font-bold tracking-wider';
+          appendLog('POLICY_RESTORE: Pedestrian crosswalk prioritization online.', 'text-secondary');
+        }
+      });
+    }
+
+    // Override Action Buttons
+    const btnAllRed = document.getElementById('btnAllRed');
+    if (btnAllRed) {
+      btnAllRed.addEventListener('click', () => {
+        appendLog('CRITICAL_OVERRIDE: EMERGENCY ALL-RED ENGAGED. ALL SIGNALS TERMINATED.', 'text-error font-bold');
+      });
+    }
+
+    const btnResumeAI = document.getElementById('btnResumeAI');
+    if (btnResumeAI) {
+      btnResumeAI.addEventListener('click', () => {
+        appendLog('SUPERVISOR_RESET: Handing node governance back to DQN Autonomous Agent.', 'text-primary-container font-bold');
+      });
+    }
+
+    const btnForceNS = document.getElementById('btnForceNS');
+    if (btnForceNS) {
+      btnForceNS.addEventListener('click', () => {
+        appendLog('MANUAL_SIGNAL: Forcing immediate priority transition to N-S Corridor.', 'text-secondary');
+      });
+    }
+
+    const btnForceEW = document.getElementById('btnForceEW');
+    if (btnForceEW) {
+      btnForceEW.addEventListener('click', () => {
+        appendLog('MANUAL_SIGNAL: Forcing extension on E-W Corridor green phase.', 'text-secondary');
+      });
+    }
+
+  })();
+</script></main></div></body></html>
